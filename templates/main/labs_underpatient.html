@@ -369,7 +369,7 @@
                 <div class="patient-info">
                     <div class="labaction-section">
                         <!-- Initially hide the PDF icon if no report is uploaded yet -->
-                        <a href="https://drishtis.app/DrishtiLaboratory/static/assets/img/{{lab.patient_labtestreport}}?t={{ timestamp }}" target="_blank" class="pdf-link"  data-labinvestigation-id="{{ lab.patient_labinvestigation_id }}" style="display: {% if lab.patient_labtestreport == 'Sample Report' %}none{% else %}block{% endif %};">
+                        <a href="https://bringmycare.app/BringmycareLaboratory/static/assets/img/{{lab.patient_labtestreport}}?t={{ timestamp }}" target="_blank" class="pdf-link"  data-labinvestigation-id="{{ lab.patient_labinvestigation_id }}" style="display: {% if lab.patient_labtestreport == 'Sample Report' %}none{% else %}block{% endif %};">
                             <i class="fas fa-file-pdf pdf-icon"></i>
                         </a>
             
@@ -431,7 +431,7 @@
                             // Dynamically add PDF icon with the correct file path
                             const pdfLink = document.querySelector(`.pdf-link[data-labinvestigation-id="${labId}"]`);
                             if (pdfLink) {
-                                pdfLink.href = `https://drishtis.app/DrishtiLaboratory/static/assets/img/${labId}.pdf`;  // Fixed the URL typo
+                                pdfLink.href = `https://bringmycare.app/BringmycareLaboratory/static/assets/img/${labId}.pdf`;  // Fixed the URL typo
                                 pdfLink.style.display = 'block'; // Show the PDF icon after setting the href
                             }
                         } else {

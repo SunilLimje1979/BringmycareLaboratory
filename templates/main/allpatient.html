@@ -326,7 +326,7 @@
             activeCard = this;
     
             // Fetch patient details using AJAX
-            fetch(`/DrishtiLaboratory/get_labs_under_patient/${prescription_id}`)
+            fetch(`/BringmycareLaboratory/get_labs_under_patient/${prescription_id}`)
                 .then(response => response.text())
                 .then(html => {
                     const patientDetails = document.getElementById('getpatientdetails');
@@ -525,7 +525,7 @@
         activeCard = this;
 
         // Fetch patient details using AJAX
-        fetch(`/DrishtiLaboratory/get_labs_under_patient/${prescription_id}`)
+        fetch(`/BringmycareLaboratory/get_labs_under_patient/${prescription_id}`)
             .then(response => response.text())
             .then(html => {
                 const patientDetails = document.getElementById('getpatientdetails');
